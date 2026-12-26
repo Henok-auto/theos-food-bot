@@ -332,3 +332,4 @@ async def callbacks(update: Update, context: ContextTypes.DEFAULT_TYPE):
             f"🛒 *Your Cart*\n{text}\n\n*Subtotal:* {subtotal} ETB",
             parse_mode="Markdown",
             reply_markup=cart_kb(True),
+)
